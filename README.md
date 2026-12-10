@@ -83,3 +83,8 @@ GitHub Actions بتشوف الـ Exit Code النهائي:
 Non-zero → الـ Step فشلت ❌
 
 بافتراض إن Node.js وnpm متاحين وإن مفيش أخطاء تشغيل أخرى.
+
+app.js: الكود اللي بنختبره.
+test.sh: بيستدعي الكود ويقارن النتيجة بالمتوقع.
+package.json: بيعرّف أمر npm test اللي بيشغّل test.sh.
+GitHub Actions: بتشغّل npm test تلقائيًا على الـ Runner وبتعرض نجاح أو فشل الاختبار.
