@@ -87,4 +87,4 @@ Non-zero → الـ Step فشلت ❌
 app.js: الكود اللي بنختبره.
 test.sh: بيستدعي الكود ويقارن النتيجة بالمتوقع.
 package.json: بيعرّف أمر npm test اللي بيشغّل test.sh.
-GitHub Actions: بتشغّل npm test تلقائيًا على الـ Runner وبتعرض نجاح أو فشل الاختبار.
+GitHub Actions: بتشغّل npm                       test تلقائيًا على الـ Runner وبتعرض نجاح أو فشل الاختبار.
