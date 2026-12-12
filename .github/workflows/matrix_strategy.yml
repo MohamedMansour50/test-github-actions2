@@ -1,16 +1,16 @@
 on:
-    workflow_dispatch:
+  workflow_dispatch:
 jobs:
-    job_1:
-      strategy:
-        fail-fast: false
-        max-parallel: 3
-        matrix:
-          os: [ubuntu-latest, windows-latest, macos-latest]
-          node_version: [14.x,15.x,16.x] # each version of node will run on each os
-       runs-on: ${{ matrix.os }}
-       steps:
+  job_1:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node_version: [14.x,15.x,16.x] # each version of node will run on each os
+    runs-on: ${{ matrix.os }}
+    steps:
        - uses: actions/setup-node@v3.6.0 # this action sets up a node environment for the job on the runner
          with: 
            node-version: ${{ matrix.node_version }}
-           
+
